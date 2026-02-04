@@ -1,0 +1,37 @@
+[
+  {
+    "name": "thedotmack/claude-mem",
+    "url": "https://github.com/thedotmack/claude-mem",
+    "description": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        thedotmack /\n\n      claude-mem  \n\n    \n      A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions.",
+    "language": "TypeScript",
+    "stars_today": "2,618"
+  },
+  {
+    "name": "masoncl/review-prompts",
+    "url": "https://github.com/masoncl/review-prompts",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        masoncl /\n\n      review-prompts  \n\n    \n      AI review prompts",
+    "language": "Python",
+    "stars_today": "288"
+  },
+  {
+    "name": "openai/skills",
+    "url": "https://github.com/openai/skills",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        openai /\n\n      skills  \n\n    \n      Skills Catalog for Codex",
+    "language": "Python",
+    "stars_today": "730"
+  },
+  {
+    "name": "automazeio/ccpm",
+    "url": "https://github.com/automazeio/ccpm",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        automazeio /\n\n      ccpm  \n\n    \n      Project management system for Claude Code using GitHub Issues and Git worktrees for parallel agent execution.",
+    "language": "Shell",
+    "stars_today": "384"
+  },
+  {
+    "name": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "description": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        obra /\n\n      superpowers  \n\n    \n      An agentic skills framework &amp; software development methodology that works.",
+    "language": "Shell",
+    "stars_today": "998"
+  }
+]
