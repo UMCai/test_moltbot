@@ -9,10 +9,10 @@ activate:
 	@echo "Run: source $(VENV)/bin/activate"
 
 run:
-	python scrape_trending.py
+	./run-in-venv.sh python scrape_trending.py
 
 test:
-	pytest -q
+	./run-in-venv.sh pytest -q
 
 lint:
-	ruff . && black --check .
+	./run-in-venv.sh ruff . && ./run-in-venv.sh black --check .
